@@ -1,17 +1,15 @@
-// Now Playing + Clock pages, 480x320 landscape, TFT_eSPI.
-// Tap the time at the top of Now Playing to open the clock page.
-// Tap "Now Playing" at the top left of the clock page to go back.
 
 #include <SPI.h>
 #include <TFT_eSPI.h>
 #include <Arduino.h>
 #include <time.h>
 #include <WiFi.h>
+#include "ble_ams.h"
 
 TFT_eSPI tft = TFT_eSPI();
 
-const char *WIFI_SSID = "Vkst ";            // exact name, no trailing space
-const char *WIFI_PASS = "Vgd2006ubjc!";   // put your password back here
+const char *WIFI_SSID = "";            // exact name, no trailing space
+const char *WIFI_PASS = "";   // put your password back here
 
 // Touch calibration. Run TFT_eSPI's "Touch_calibrate" example (examples >
 // 480 x 320 > Touch_calibrate), then paste the 5 numbers it prints here.
